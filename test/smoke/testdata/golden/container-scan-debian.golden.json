@@ -66,7 +66,7 @@
             "pkg:deb/debian/adduser@3.134?arch=all\u0026distro=debian-12.15",
             "pkg:deb/debian/debian-archive-keyring@2023.3%2Bdeb12u2?arch=all\u0026distro=debian-12.15",
             "pkg:deb/debian/gpgv@2.2.40-1.1%2Bdeb12u2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=gnupg2",
-            "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+            "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
             "pkg:deb/debian/libc6@2.36-9%2Bdeb12u14?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=glibc",
             "pkg:deb/debian/libgcc-s1@12.2.0-14%2Bdeb12u1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=gcc-12",
             "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=gnutls28",
@@ -74,7 +74,7 @@
             "pkg:deb/debian/libstdc%2B%2B6@12.2.0-14%2Bdeb12u1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=gcc-12",
             "pkg:deb/debian/libsystemd0@252.39-1~deb12u2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=systemd"
           ],
-          "id": "pkg:deb/debian/apt@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15",
+          "id": "pkg:deb/debian/apt@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15",
           "licenses": [
             {
               "type": "declared",
@@ -143,9 +143,9 @@
             }
           ],
           "name": "debian:apt",
-          "package_ref": "pkg:deb/debian/apt@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15",
-          "purl": "pkg:deb/debian/apt@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15",
-          "version": "2.6.1"
+          "package_ref": "pkg:deb/debian/apt@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15",
+          "purl": "pkg:deb/debian/apt@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15",
+          "version": "2.6.2"
         },
         {
           "depends_on": [],
@@ -381,7 +381,7 @@
             "pkg:deb/debian/libzstd1@1.5.4%2Bdfsg2-5?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=libzstd",
             "pkg:deb/debian/zlib1g@1:1.2.13.dfsg-1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=zlib"
           ],
-          "id": "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+          "id": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
           "licenses": [
             {
               "type": "declared",
@@ -418,9 +418,9 @@
             }
           ],
           "name": "debian:libapt-pkg6.0",
-          "package_ref": "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
-          "purl": "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
-          "version": "2.6.1"
+          "package_ref": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+          "purl": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+          "version": "2.6.2"
         },
         {
           "depends_on": [],
@@ -10906,7 +10906,7 @@
           "depends_on": [
             "pkg:deb/debian/debconf@1.5.82?arch=all\u0026distro=debian-12.15"
           ],
-          "id": "pkg:deb/debian/tzdata@2026e-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
+          "id": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
           "licenses": [
             {
               "type": "declared",
@@ -10956,9 +10956,9 @@
             }
           ],
           "name": "debian:tzdata",
-          "package_ref": "pkg:deb/debian/tzdata@2026e-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
-          "purl": "pkg:deb/debian/tzdata@2026e-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
-          "version": "2026e-0+deb12u1"
+          "package_ref": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
+          "purl": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
+          "version": "2026f-0+deb12u1"
         }
       ],
       "detector": "syft-detector",
@@ -12647,10 +12647,10 @@
     },
     {
       "cpes": [
-        "cpe:2.3:a:apt:apt:2.6.1:*:*:*:*:*:*:*"
+        "cpe:2.3:a:apt:apt:2.6.2:*:*:*:*:*:*:*"
       ],
       "ecosystem": "dpkg",
-      "id": "pkg:deb/debian/apt@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15",
+      "id": "pkg:deb/debian/apt@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15",
       "licenses": [
         {
           "type": "declared",
@@ -12675,9 +12675,9 @@
       "name": "apt",
       "org": "debian",
       "package_manager": "dpkg",
-      "purl": "pkg:deb/debian/apt@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15",
+      "purl": "pkg:deb/debian/apt@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15",
       "type": "deb",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "vulnerabilities": []
     },
     {
@@ -13632,15 +13632,15 @@
     },
     {
       "cpes": [
-        "cpe:2.3:a:libapt-pkg6.0:libapt-pkg6.0:2.6.1:*:*:*:*:*:*:*",
-        "cpe:2.3:a:libapt-pkg6.0:libapt_pkg6.0:2.6.1:*:*:*:*:*:*:*",
-        "cpe:2.3:a:libapt:libapt-pkg6.0:2.6.1:*:*:*:*:*:*:*",
-        "cpe:2.3:a:libapt:libapt_pkg6.0:2.6.1:*:*:*:*:*:*:*",
-        "cpe:2.3:a:libapt_pkg6.0:libapt-pkg6.0:2.6.1:*:*:*:*:*:*:*",
-        "cpe:2.3:a:libapt_pkg6.0:libapt_pkg6.0:2.6.1:*:*:*:*:*:*:*"
+        "cpe:2.3:a:libapt-pkg6.0:libapt-pkg6.0:2.6.2:*:*:*:*:*:*:*",
+        "cpe:2.3:a:libapt-pkg6.0:libapt_pkg6.0:2.6.2:*:*:*:*:*:*:*",
+        "cpe:2.3:a:libapt:libapt-pkg6.0:2.6.2:*:*:*:*:*:*:*",
+        "cpe:2.3:a:libapt:libapt_pkg6.0:2.6.2:*:*:*:*:*:*:*",
+        "cpe:2.3:a:libapt_pkg6.0:libapt-pkg6.0:2.6.2:*:*:*:*:*:*:*",
+        "cpe:2.3:a:libapt_pkg6.0:libapt_pkg6.0:2.6.2:*:*:*:*:*:*:*"
       ],
       "ecosystem": "dpkg",
-      "id": "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+      "id": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
       "licenses": [
         {
           "type": "declared",
@@ -13665,9 +13665,9 @@
       "name": "libapt-pkg6.0",
       "org": "debian",
       "package_manager": "dpkg",
-      "purl": "pkg:deb/debian/libapt-pkg6.0@2.6.1?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
+      "purl": "pkg:deb/debian/libapt-pkg6.0@2.6.2?arch=\u003carch\u003e\u0026distro=debian-12.15\u0026upstream=apt",
       "type": "deb",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "vulnerabilities": []
     },
     {
@@ -16631,10 +16631,10 @@
     },
     {
       "cpes": [
-        "cpe:2.3:a:tzdata:tzdata:2026e-0\\+deb12u1:*:*:*:*:*:*:*"
+        "cpe:2.3:a:tzdata:tzdata:2026f-0\\+deb12u1:*:*:*:*:*:*:*"
       ],
       "ecosystem": "dpkg",
-      "id": "pkg:deb/debian/tzdata@2026e-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
+      "id": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
       "licenses": [
         {
           "type": "declared",
@@ -16644,9 +16644,9 @@
       "name": "tzdata",
       "org": "debian",
       "package_manager": "dpkg",
-      "purl": "pkg:deb/debian/tzdata@2026e-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
+      "purl": "pkg:deb/debian/tzdata@2026f-0%2Bdeb12u1?arch=all\u0026distro=debian-12.15",
       "type": "deb",
-      "version": "2026e-0+deb12u1",
+      "version": "2026f-0+deb12u1",
       "vulnerabilities": []
     },
     {

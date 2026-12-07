@@ -15,9 +15,9 @@ require (
 	github.com/bomly-dev/bomly-plugin-scorecard-matcher v0.4.1
 	github.com/bomly-dev/bomly-plugin-syft-detector v0.7.0
 	github.com/bomly-dev/bomly-sdk v0.17.0
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-plugin v1.8.0
 	github.com/mark3labs/mcp-go v1.6.0

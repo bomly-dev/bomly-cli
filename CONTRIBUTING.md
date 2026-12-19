@@ -55,12 +55,16 @@ regenerated docs.
 
 ## Commit style
 
-Conventional commits drive releases: `feat:` → minor, anything else → patch,
-`type!:`/`BREAKING CHANGE:` → major, `[skip release]` to suppress. Squash-merge
-titles determine the bump.
+Use Conventional Commit-style pull request titles (`fix:`, `feat:`, `docs:`,
+`build:`, ...). Pull requests are squash-merged, so the title becomes the
+commit on `main`. The prefix describes the change; it does not choose a
+release or its version bump.
 
 ## Releases
 
-Merges to `main` create draft releases automatically; publishing runs
-GoReleaser with signed checksums and provenance. See
+Releases are cut deliberately, never by merging. A maintainer runs the
+**Auto Version** workflow from `main` and chooses the bump (`patch`, `minor`,
+or `major`); it pushes the `vX.Y.Z` tag, and that tag triggers **Release**,
+which runs GoReleaser with signed checksums and SLSA provenance. See
+[dev-docs/RELEASE_CHECKLIST.md](dev-docs/RELEASE_CHECKLIST.md) for the steps and
 [docs/INSTALLATION.md](docs/INSTALLATION.md) for the artifacts users receive.

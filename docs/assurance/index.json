@@ -1,8 +1,17 @@
 {
   "schema_version": "bomly.assurance-index/v1",
-  "latest": "v0.30.2",
-  "generated_at": "2026-12-03T08:11:03Z",
+  "latest": "v0.30.3",
+  "generated_at": "2026-12-22T00:28:04Z",
   "releases": [
+    {
+      "tag": "v0.30.3",
+      "version": "0.30.3",
+      "published_at": "2026-12-22T00:25:51Z",
+      "generated_at": "2026-12-22T00:28:04Z",
+      "verdict": "degraded",
+      "gates_failed": 0,
+      "path": "reports/v0.30.3.json"
+    },
     {
       "tag": "v0.30.2",
       "version": "0.30.2",
